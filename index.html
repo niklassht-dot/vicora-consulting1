@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicora Consulting | KI für Bauvorhaben</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .vicora-navy { background-color: #0A1128; }
+        .vicora-gold { background-color: #F5C200; }
+        .vicora-red { background-color: #E63946; }
+        .vicora-dark { background-color: #050A1A; }
+        .text-vicora-navy { color: #0A1128; }
+        .text-vicora-gold { color: #F5C200; }
+        .text-vicora-red { color: #E63946; }
+        .border-vicora-gold { border-color: #F5C200; }
+        .border-vicora-red { border-color: #E63946; }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-white text-[#0A1128]">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 vicora-navy border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 vicora-gold rounded flex items-center justify-center font-bold text-[#0A1128] text-xl">VC</div>
+                    <span class="text-white font-bold tracking-tight text-lg hidden sm:block">VICORA CONSULTING</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#" class="text-white/80 hover:text-vicora-gold transition-colors text-sm font-medium">Startseite</a>
+                    <a href="#lv-analyse" class="text-white/80 hover:text-vicora-gold transition-colors text-sm font-medium">LV-Analyse</a>
+                    <a href="#baujurist" class="text-white/80 hover:text-vicora-gold transition-colors text-sm font-medium">Digitaler Baujurist</a>
+                    <a href="#" class="text-white/80 hover:text-vicora-gold transition-colors text-sm font-medium">Referenzen</a>
+                    <a href="#" class="text-white/80 hover:text-vicora-gold transition-colors text-sm font-medium">Vorteile</a>
+                    <a href="#kontakt" class="vicora-gold text-[#0A1128] px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-white transition-all">Kostenfreien Demotermin vereinbaren</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-white"><i data-lucide="menu"></i></button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden vicora-navy border-b border-white/10 px-4 py-6 space-y-4">
+            <a href="#" class="block text-white/80 hover:text-vicora-gold text-base font-medium">Startseite</a>
+            <a href="#lv-analyse" class="block text-white/80 hover:text-vicora-gold text-base font-medium">LV-Analyse</a>
+            <a href="#baujurist" class="block text-white/80 hover:text-vicora-gold text-base font-medium">Digitaler Baujurist</a>
+            <a href="#kontakt" class="block w-full vicora-gold text-[#0A1128] px-5 py-3 rounded-lg font-semibold text-sm text-center">Kostenfreien Demotermin vereinbaren</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 vicora-navy overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-[#F5C200]/5 to-transparent pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                        KI macht deine Bauvorhaben <span class="text-vicora-gold">profitabler</span> – In Rekordzeit
+                    </h1>
+                    <p class="text-xl text-white/70 mb-8 leading-relaxed">
+                        Risiken erkennen. Potenziale nutzen. Mehr abrechnen. Zeit sparen. Von der Kalkulation bis zum letzten Nachtrag.
+                    </p>
+                    <div class="space-y-4 mb-10">
+                        <div class="flex gap-3">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-[#F5C200]/20 flex items-center justify-center"><i data-lucide="check" class="w-4 h-4 text-vicora-gold"></i></div>
+                            <p class="text-white/80 text-sm md:text-base">10-20% mehr Umsatz pro Projekt, weil keine Leistung mehr übersehen wird.</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-[#F5C200]/20 flex items-center justify-center"><i data-lucide="check" class="w-4 h-4 text-vicora-gold"></i></div>
+                            <p class="text-white/80 text-sm md:text-base">Weniger diskutieren. Mehr abrechnen. 100% VOB-konform.</p>
+                        </div>
+                        <div class="flex gap-3">
+                            <div class="flex-shrink-0 w-6 h-6 rounded-full bg-[#F5C200]/20 flex items-center justify-center"><i data-lucide="check" class="w-4 h-4 text-vicora-gold"></i></div>
+                            <p class="text-white/80 text-sm md:text-base">Massive Zeitersparnis durch KI-gestützte Prozesse.</p>
+                        </div>
+                    </div>
+                    <a href="#kontakt" class="vicora-gold text-[#0A1128] px-8 py-4 rounded-xl font-bold text-lg hover:bg-white transition-all shadow-lg inline-flex items-center gap-2">
+                        Jetzt kostenfreien Demotermin vereinbaren <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+                <div class="relative">
+                    <div class="relative aspect-square max-w-md mx-auto">
+                        <div class="absolute inset-0 bg-[#F5C200]/20 blur-3xl rounded-full"></div>
+                        <div class="relative z-10 w-full h-full vicora-dark border border-white/10 rounded-3xl p-8 flex flex-col justify-center items-center shadow-2xl">
+                            <div class="grid grid-cols-2 gap-4 w-full">
+                                <div class="bg-white/5 border border-white/10 p-6 rounded-2xl flex flex-col items-center gap-3 animate-float">
+                                    <i data-lucide="file-text" class="w-8 h-8 text-vicora-gold"></i>
+                                    <span class="text-white font-medium">LVs</span>
+                                </div>
+                                <div class="bg-white/5 border border-white/10 p-6 rounded-2xl flex flex-col items-center gap-3 animate-float" style="animation-delay: 0.5s">
+                                    <i data-lucide="shield" class="w-8 h-8 text-vicora-gold"></i>
+                                    <span class="text-white font-medium">Regelwerke</span>
+                                </div>
+                                <div class="bg-white/5 border border-white/10 p-6 rounded-2xl flex flex-col items-center gap-3 animate-float" style="animation-delay: 1s">
+                                    <i data-lucide="clock" class="w-8 h-8 text-vicora-gold"></i>
+                                    <span class="text-white font-medium">Verträge</span>
+                                </div>
+                                <div class="bg-white/5 border border-white/10 p-6 rounded-2xl flex flex-col items-center gap-3 animate-float" style="animation-delay: 1.5s">
+                                    <i data-lucide="trending-up" class="w-8 h-8 text-vicora-gold"></i>
+                                    <span class="text-white font-medium">VOB</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-20 pt-10 border-t border-white/10">
+                <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale">
+                    <span class="text-white font-bold text-2xl">KSG</span>
+                    <span class="text-white font-bold text-2xl">Pretzer</span>
+                    <span class="text-white font-bold text-2xl">Triesch</span>
+                    <span class="text-white font-bold text-2xl">RBA</span>
+                    <span class="text-white font-bold text-2xl">CA</span>
+                    <span class="text-white font-bold text-2xl">IAU</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-24 vicora-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Die wahren Baustellen im VOB-Alltag</h2>
+                <div class="w-20 h-1 vicora-gold mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="vicora-navy p-8 rounded-3xl border border-white/5">
+                    <h3 class="text-2xl font-bold text-white mb-6"><span class="text-vicora-gold">01.</span> LV-Salat macht Kalkulation zum Glücksspiel</h3>
+                    <p class="text-white/70 leading-relaxed">Unklare, widersprüchliche oder lückenhafte Angaben sind Alltag. Du kalkulierst ins Blaue und trägst das wirtschaftliche Risiko.</p>
+                </div>
+                <div class="vicora-navy p-8 rounded-3xl border border-white/5">
+                    <h3 class="text-2xl font-bold text-white mb-6"><span class="text-vicora-gold">02.</span> Die Baustelle läuft – aber du zahlst den Preis</h3>
+                    <p class="text-white/70 leading-relaxed">Wenig Zeit, viel Verantwortung. Dokumentation fehlt, weil niemand weiß, was VOB-konform wäre. Verluste entstehen unbemerkt.</p>
+                </div>
+            </div>
+            <div class="vicora-navy border-2 border-vicora-red/50 rounded-3xl p-8 md:p-12">
+                <h3 class="text-2xl font-bold text-white mb-8">Unterm Strich – <span class="text-vicora-red">Du verlierst:</span></h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="flex gap-4"><i data-lucide="x" class="text-vicora-red"></i><p class="text-white/80">Abrechenbare Leistungen gehen im Chaos unter.</p></div>
+                    <div class="flex gap-4"><i data-lucide="x" class="text-vicora-red"></i><p class="text-white/80">Nachträge werden abgelehnt oder gekürzt.</p></div>
+                    <div class="flex gap-4"><i data-lucide="x" class="text-vicora-red"></i><p class="text-white/80">Stundenlanger Kampf mit Paragrafen statt Bauen.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution 1 -->
+    <section id="lv-analyse" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-8">Kalkulation mit voller Kontrolle: <br><span class="text-vicora-gold">KI-gestützte LV-Analyse</span></h2>
+                    <div class="bg-[#F5C200]/10 border-l-4 border-vicora-gold p-6 mb-8">
+                        <h4 class="text-xl font-bold mb-4">Die Lösung: KI-basierte LV-Analyse vor Kalkulation</h4>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full vicora-gold"></div>Unwirksamkeiten & Klauseln</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full vicora-gold"></div>Unklarheiten & Spielräume</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full vicora-gold"></div>Widersprüche im LV</li>
+                            <li class="flex items-center gap-2"><div class="w-1.5 h-1.5 rounded-full vicora-gold"></div>VOB/C-Verstöße</li>
+                        </ul>
+                    </div>
+                    <a href="#kontakt" class="vicora-navy text-white px-8 py-4 rounded-xl font-bold hover:bg-[#F5C200] hover:text-[#0A1128] transition-all inline-block">Jetzt kostenfreien Demotermin vereinbaren</a>
+                </div>
+                <div class="vicora-navy rounded-3xl p-4 shadow-2xl">
+                    <div class="vicora-dark rounded-2xl aspect-video flex items-center justify-center relative">
+                        <div class="text-center">
+                            <div class="w-16 h-16 vicora-gold rounded-full flex items-center justify-center mx-auto mb-4"><i data-lucide="play" class="fill-current"></i></div>
+                            <p class="text-white font-medium">Praxisbeispiel: LV-Analyse live</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution 2 -->
+    <section id="baujurist" class="py-24 vicora-navy">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <div class="bg-white/5 border border-white/10 rounded-3xl p-4 max-w-[300px] mx-auto">
+                        <div class="bg-[#E5DDD5] rounded-2xl aspect-[9/16] flex flex-col overflow-hidden">
+                            <div class="bg-[#075E54] p-4 text-white text-xs font-bold">Digitaler Baujurist</div>
+                            <div class="p-4 space-y-4 flex-1">
+                                <div class="bg-white p-2 rounded text-[10px] shadow-sm">Wie kann ich helfen?</div>
+                                <div class="bg-[#DCF8C6] p-2 rounded text-[10px] shadow-sm ml-auto">Nachtrag für Erdbewegung?</div>
+                                <div class="bg-white p-2 rounded text-[10px] shadow-sm">Prüfe LV... Laut VOB/B §2 Abs. 6 möglich.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-8">Klarheit auf der Baustelle: <br><span class="text-vicora-gold">Der digitale Baujurist</span></h2>
+                    <div class="bg-white/5 border-l-4 border-vicora-gold p-6 mb-8">
+                        <h4 class="text-xl font-bold text-vicora-gold mb-4">Direkt auf dem Handy</h4>
+                        <ul class="space-y-4 text-white/80 text-sm">
+                            <li class="flex gap-3"><i data-lucide="message-square" class="text-vicora-gold"></i>Beantwortet Fragen zur VOB</li>
+                            <li class="flex gap-3"><i data-lucide="message-square" class="text-vicora-gold"></i>Prüft Projektunterlagen sofort</li>
+                            <li class="flex gap-3"><i data-lucide="message-square" class="text-vicora-gold"></i>Erstellt fertige Anzeigen-Entwürfe</li>
+                        </ul>
+                    </div>
+                    <a href="#kontakt" class="vicora-gold text-[#0A1128] px-8 py-4 rounded-xl font-bold hover:bg-white transition-all inline-block">Jetzt kostenfreien Demotermin vereinbaren</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt Formular -->
+    <section id="kontakt" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Kostenfreien Demotermin vereinbaren</h2>
+                <p class="text-gray-500">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+            </div>
+            <form id="form1" class="space-y-5" onsubmit="submitForm(event,'form1','success1')">
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">Name *</label>
+                        <input type="text" required placeholder="Max Mustermann" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">Unternehmen *</label>
+                        <input type="text" required placeholder="Musterbau GmbH" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">E-Mail *</label>
+                        <input type="email" required placeholder="max@musterbau.de" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium mb-1.5">Telefon</label>
+                        <input type="tel" placeholder="+49 89 123456" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#0A1128] transition-colors" />
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-1.5">Nachricht</label>
+                    <textarea rows="4" placeholder="Womit können wir Ihnen helfen?" class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[#0A1128] transition-colors resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full vicora-gold text-[#0A1128] py-4 rounded-xl font-bold text-base hover:bg-[#0A1128] hover:text-white transition-all">
+                    Jetzt Demotermin anfragen →
+                </button>
+            </form>
+            <div id="success1" class="hidden text-center py-12">
+                <div class="text-5xl mb-4">✅</div>
+                <h3 class="text-2xl font-bold mb-2">Vielen Dank!</h3>
+                <p class="text-gray-500">Wir melden uns innerhalb von 24 Stunden bei Ihnen.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="vicora-dark py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-10">
+                <div>
+                    <div class="flex items-center gap-2 mb-3">
+                        <div class="w-8 h-8 vicora-gold rounded flex items-center justify-center font-bold text-[#0A1128] text-sm">VC</div>
+                        <span class="text-white font-bold">VICORA CONSULTING</span>
+                    </div>
+                    <p class="text-white/40 text-xs">Savkovic&amp;Quester GbR</p>
+                </div>
+                <div>
+                    <p class="text-white/40 text-xs uppercase tracking-widest mb-3">Adresse</p>
+                    <p class="text-white/70 text-sm">Rudolf Diesel Straße 11<br>82205 Gilching, Deutschland</p>
+                </div>
+                <div>
+                    <p class="text-white/40 text-xs uppercase tracking-widest mb-3">Kontakt</p>
+                    <p class="text-white/70 text-sm">info@vicora-consulting.de<br>+49 8152 9299864</p>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-white/20 text-sm">© 2026 Savkovic&amp;Quester GbR · Vicora Consulting</p>
+                <div class="flex gap-6 text-white/30 text-sm">
+                    <a href="#" class="hover:text-white/60 transition-colors">Impressum</a>
+                    <a href="#" class="hover:text-white/60 transition-colors">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        function submitForm(e, formId, successId) {
+            e.preventDefault();
+            document.getElementById(formId).classList.add('hidden');
+            document.getElementById(successId).classList.remove('hidden');
+        }
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
